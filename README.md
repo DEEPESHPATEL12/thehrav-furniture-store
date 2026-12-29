@@ -4,6 +4,22 @@ A full-stack e-commerce and billing system. Customers browse by room, order with
 
 **Stack:** Node.js, Express, PostgreSQL, vanilla JavaScript, HTML and CSS. No build step.
 
+## Screenshots
+
+![Home page with a product card open over the living room photo](docs/screenshots/home.jpg)
+
+| Shop | Checkout with GST |
+|---|---|
+| ![Shop page with room filters](docs/screenshots/shop.jpg) | ![Checkout showing IGST for another state](docs/screenshots/checkout.jpg) |
+
+| Admin overview | Automatic PDF invoice |
+|---|---|
+| ![Admin panel with cash, GST and order totals](docs/screenshots/admin.jpg) | ![GST invoice](docs/screenshots/invoice.png) |
+
+| Terrace | Phone |
+|---|---|
+| ![Terrace photo with the cane chair selected](docs/screenshots/terrace.jpg) | <img src="docs/screenshots/phone.jpg" alt="Home page on a phone" width="260"> |
+
 ## Run it
 
 You need Node.js 22.9 or newer, and PostgreSQL (or Docker).
