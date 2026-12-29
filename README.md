@@ -22,9 +22,13 @@ If you use your own PostgreSQL, create an empty database called `thehrav` first.
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/DEEPESHPATEL12/thehrav-furniture-store)
 
-`render.yaml` creates a free web service and a free PostgreSQL database. Render asks for one value, `ADMIN_PASSWORD`: use a strong one, because the site is public. Then sign in as `admin@thehrav.example`.
+1. Create a free PostgreSQL database at [neon.com](https://neon.com) and copy its connection string.
+2. Press the button above. Render asks for two values:
+   - `DATABASE_URL`: the connection string, including `?sslmode=require` at the end.
+   - `ADMIN_PASSWORD`: a strong password, because the site is public.
+3. When it finishes, sign in as `admin@thehrav.example`.
 
-Free plan limits: the site sleeps after 15 minutes without visitors and takes about a minute to wake, the free database expires after 30 days, and a workspace can have only one free database.
+The tables and starter products are added on the first start. On Render's free plan the site sleeps after 15 minutes without visitors and takes about a minute to wake.
 
 ## Tests
 
