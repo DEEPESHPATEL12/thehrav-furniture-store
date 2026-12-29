@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All furniture | Thehrav</title>
+<meta name="description" content="Browse every Thehrav piece by room, price or name.">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/urbanist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+<script type="module" src="/js/shop.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"></header>
+<main id="main" tabindex="-1">
+<div class="wrap page"><h1>All furniture</h1><p class="muted" id="count" role="status"></p>
+<div class="filters"><div class="chips" role="group" aria-label="Room"><button class="chip" type="button" data-room="" aria-pressed="true">All</button><button class="chip" type="button" data-room="living" aria-pressed="false">Living room</button><button class="chip" type="button" data-room="kitchen" aria-pressed="false">Kitchen</button><button class="chip" type="button" data-room="bedroom" aria-pressed="false">Bedroom</button><button class="chip" type="button" data-room="terrace" aria-pressed="false">Terrace</button></div>
+<div class="field"><label for="q">Search</label><input id="q" type="search" maxlength="80"></div>
+<div class="field"><label for="sort">Sort by</label><select id="sort"><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="name">Name</option></select></div></div>
+<div id="grid"></div></div>
+</main>
+<footer class="site-footer"></footer>
+</body>
+</html>
