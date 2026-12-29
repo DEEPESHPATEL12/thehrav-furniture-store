@@ -5,6 +5,19 @@ import bcrypt from 'bcryptjs';
 import { pool, query } from '../src/db.js';
 import { products } from './products.js';
 
+try {
+  await query('SELECT 1');
+} catch (err) {
+  const reasons = {
+    ENOTFOUND: 'The host name in DATABASE_URL does not exist. Copy the address again.',
+    ECONNREFUSED: 'Nothing is answering at the address in DATABASE_URL. Check the host and port.',
+    '28P01': 'The user name or password in DATABASE_URL is wrong.',
+    '3D000': 'The database named in DATABASE_URL does not exist.',
+  };
+  console.error(`Could not connect to the database. ${reasons[err.code] ?? err.message}`);
+  process.exit(1);
+}
+
 await query(await fs.readFile(new URL('./schema.sql', import.meta.url), 'utf8'));
 
 for (const p of products) {

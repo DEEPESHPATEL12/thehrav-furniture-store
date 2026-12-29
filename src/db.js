@@ -1,7 +1,14 @@
 import pg from 'pg';
 
+// Hosts often offer the address as a full command (psql 'postgresql://...'), so keep only the address itself.
+const databaseUrl = process.env.DATABASE_URL?.match(/postgres(?:ql)?:\/\/[^\s'"]+/)?.[0];
+if (!databaseUrl) {
+  console.error('DATABASE_URL is missing or is not a PostgreSQL address. It should start with postgresql://');
+  process.exit(1);
+}
+
 export const pool = new pg.Pool({
-  connectionString: process.env.DATABASE_URL,
+  connectionString: databaseUrl,
   ssl: process.env.PGSSL === 'true' ? { rejectUnauthorized: false } : undefined,
 });
 pool.on('error', (err) => console.error('Idle database connection failed:', err.message));
