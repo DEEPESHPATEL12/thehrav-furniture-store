@@ -34,18 +34,6 @@ npm start                   # http://localhost:3000
 
 If you use your own PostgreSQL, create an empty database called `thehrav` first.
 
-## Put it online with Render
-
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/DEEPESHPATEL12/thehrav-furniture-store)
-
-1. Create a free PostgreSQL database at [neon.com](https://neon.com) and copy its connection string.
-2. Press the button above. Render asks for two values:
-   - `DATABASE_URL`: the connection string, including `?sslmode=require` at the end.
-   - `ADMIN_PASSWORD`: a strong password, because the site is public.
-3. When it finishes, sign in as `admin@thehrav.example`.
-
-The tables and starter products are added on the first start. On Render's free plan the site sleeps after 15 minutes without visitors and takes about a minute to wake.
-
 ## Tests
 
 The tests wipe the database they use, so give them their own. Add `TEST_DATABASE_URL` to `.env`, then run `npm test`.
